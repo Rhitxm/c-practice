@@ -2,6 +2,11 @@
 
 #include <stdio.h>
 
+void area(int side){
+   
+   printf("Area of a square = %d ",side * side);
+}
+
 int main ()
 {
    int side;
@@ -9,7 +14,7 @@ int main ()
    printf("Enter a number = ");
    scanf("%d",&side);
 
-   printf("Area of a square = %d ",side * side);
+   area(side);
 
   return 0;
   
